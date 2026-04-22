@@ -1,0 +1,14 @@
+crewai
+langchain
+langchain-google-genai
+google-generativeai
+google-genai
+chromadb
+sentence-transformers
+arxiv
+streamlit
+python-dotenv
+pypdf
+reportlab
+python-docx
+langchain-community
